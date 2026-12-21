@@ -2,5 +2,8 @@
   "dependencies": {
     "@discordjs/collection": "^0.6.0",
     "guilded.js": "^0.7.1"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
